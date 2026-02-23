@@ -1,0 +1,71 @@
+body{
+font-family: Arial, sans-serif;
+background: whitesmoke;
+margin:0;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background: darkblue;
+padding:15px;
+color:white;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background: lightblue;
+}
+
+.profile{
+width:150px;
+border-radius:50%;
+}
+
+.section{
+max-width:900px;
+margin:auto;
+padding:60px 20px;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin-bottom:10px;
+}
+
+button{
+background: blue;
+color:white;
+padding:12px;
+border:none;
+cursor:pointer;
+}
+
+footer{
+text-align:center;
+background: darkblue;
+color:white;
+padding:20px;
+}
+
+.nav-links.active{
+display:block;
+}
+
+#menu-toggle{
+display:none;
+}
